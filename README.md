@@ -2,7 +2,9 @@
 
 把高中数学函数做成六场弹幕战。斜率一变，激光就转向。到了第四关，一颗子弹会在七轮翻倍后变成 128 颗。你能把每关唯一的一次冲刺留到最后吗？
 
-**[▶ 在线游玩](https://wt7439216.github.io/graph-break/)**　·　**[下载单文件游戏](https://github.com/wt7439216/graph-break/raw/refs/heads/main/index.html)** · 保存为 `index.html`，用 Edge 或 Chrome 打开即可离线玩。也可以在仓库中选择 **Code → Download ZIP**，解压后双击 `index.html`。
+**[▶ 在线游玩](https://bingchen13.dev/graph-break/)**　·　**[下载离线包](https://github.com/wt7439216/graph-break/archive/refs/heads/main.zip)**
+
+离线玩时，解压后双击 `index.html` 即可。只想保留游戏本体，可以在 [index.html 文件页](https://github.com/wt7439216/graph-break/blob/main/index.html) 点击右上方的 **Download raw file**。
 
 ![函数异变主界面，六位机械首领环绕坐标场](docs/home.jpg)
 
