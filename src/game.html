@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#040b19">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; font-src data:; media-src data:">
+<title>函数异变 · GRAPH BREAK</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='%23081122' d='M0 0h64v64H0z'/%3E%3Cpath fill='%235bfaef' d='M32 4 58 54 32 44 6 54Z'/%3E%3Cpath fill='%23041122' d='M32 20 44 42 32 37 20 42Z'/%3E%3Ccircle cx='32' cy='34' r='5' fill='white'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Smiley;src:url("data:font/woff2;base64,%%FONT%%") format("woff2");font-style:normal;font-weight:400;font-display:swap}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{width:100%;height:100%;margin:0;background:#030914;color:#dbf6ff;touch-action:none;overscroll-behavior:none;overflow:hidden;user-select:none;-webkit-user-select:none;font-family:"Microsoft YaHei","PingFang SC",sans-serif}
+body{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);display:grid;place-items:center}
+main{position:relative;display:grid;place-items:center;width:100%;height:100%;min-height:0;min-width:0;overflow:hidden}
+canvas{touch-action:none;outline:none;display:block;position:absolute}
+#progress{color:#5bfaf1;position:absolute;pointer-events:none;text-align:center;letter-spacing:2px;font-size:16px}
+#turn{display:none;color:#abcded;position:absolute;top:7%;font-size:clamp(14px,4vw,22px);text-align:center;line-height:1.9}
+#turn b{font:400 clamp(32px,9vw,56px) Smiley,sans-serif;display:block;color:#5bfaf1}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (orientation:portrait){#turn{display:block}}
+</style>
+</head>
+<body>
+<main id="stage">
+<canvas id="game" width="1600" height="900" tabindex="0" role="application" aria-label="函数异变，数学弹幕生存游戏" aria-describedby="instructions"></canvas>
+<div id="progress" role="status">正在载入函数异变…</div>
+<div id="turn"><b>函数异变</b>横屏游玩，视野更大</div>
+<div id="instructions" class="sr">按回车闯关，数字 1 至 6 选关，V 观看演示，方向键或 WASD 移动，空格冲刺，每关一次。拖动也能移动。Esc 暂停或返回，M 切换声音，F 切换全屏。菜单支持 Tab 切换和回车确认。</div>
+<div class="sr" id="status" aria-live="polite"></div>
+<noscript>请在支持 JavaScript 的浏览器中打开本文件。</noscript>
+</main>
+<script type="text/plain" id="font-license">%%LICENSE%%</script>
+<script>globalThis.SOUNDS=%%SOUNDS%%;</script>
+<script>%%CODE%%</script>
+</body>
+</html>

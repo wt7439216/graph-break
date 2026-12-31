@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.jpg binary
+*.mp3 binary
+*.woff2 binary
+/index.html linguist-generated=true
+/src/replay.js linguist-generated=true
